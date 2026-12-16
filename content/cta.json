@@ -1,10 +1,10 @@
 {
   "driveTest": {
     "label": "Đăng ký lái thử",
-    "heading": "Trải nghiệm\nVAN E",
+    "heading": "Trải nghiệm\nthaco towner E",
     "buttonLabel": "Đăng ký lái thử",
     "image": {
-      "src": "/images/cta/lai-thu.webp",
+      "src": "/images/uploads/mxpm6jxz-imgi_30_lai-thu.webp",
       "alt": "Đăng ký lái thử Thaco Towner E"
     }
   },
@@ -14,7 +14,7 @@
     "buttonLabel": "Tải Brochure",
     "file": "",
     "image": {
-      "src": "/images/cta/brochure.webp",
+      "src": "/images/uploads/mxpm6ne9-imgi_31_brochure.webp",
       "alt": "Brochure Thaco Towner E"
     }
   },

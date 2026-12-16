@@ -4,31 +4,31 @@
   "items": [
     {
       "image": {
-        "src": "/images/usp/300km.webp",
+        "src": "/images/uploads/mxpk49u2-imgi_7_300km.webp",
         "alt": "Quãng đường 300km"
       },
       "title": "Quãng đường\nhoạt động",
       "subtitle": "250km/1 lần sạc đầy (tùy điều kiện vận hành thực tế)",
       "imageHover": {
-        "src": "/images/usp/300km-hover.webp",
+        "src": "/images/uploads/mxpk4cgh-imgi_8_300km-hover.webp",
         "alt": "Quãng đường 300km — ảnh chi tiết"
       }
     },
     {
       "image": {
-        "src": "/images/usp/pin.webp",
+        "src": "/images/uploads/mxpk4hbu-imgi_9_pin.webp",
         "alt": "Công nghệ pin CATL 2C"
       },
       "title": "Pin thương hiệu CATL\nCông nghệ Pin 2C",
       "subtitle": "Thương hiệu pin hàng đầu thế giới, công nghệ sạc nhanh (18 phút) ",
       "imageHover": {
-        "src": "/images/usp/pin-hover.webp",
+        "src": "/images/uploads/mxpk4jrk-imgi_10_pin-hover.webp",
         "alt": "Công nghệ pin CATL 2C — ảnh chi tiết"
       }
     },
     {
       "image": {
-        "src": "/images/usp/khoang-hang.webp",
+        "src": "/images/uploads/mxpk6dz2-imgi_11_khoang-hang.webp",
         "alt": "Khoang hàng rộng rãi"
       },
       "title": "khoang hàng rộng \ncửa sau mở 270°",

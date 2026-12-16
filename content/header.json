@@ -1,18 +1,33 @@
 {
   "menu": [
-    { "label": "Giới thiệu", "href": "#gioi-thieu" },
-    { "label": "Ưu điểm", "href": "#uu-diem" },
-    { "label": "Dòng xe", "href": "#dong-xe" },
-    { "label": "Ngoại thất", "href": "#ngoai-that" },
-    { "label": "Nội thất", "href": "#noi-that" }
+    {
+      "label": "Giới thiệu",
+      "href": "#gioi-thieu"
+    },
+    {
+      "label": "Ưu điểm",
+      "href": "#uu-diem"
+    },
+    {
+      "label": "Dòng xe",
+      "href": "#dong-xe"
+    },
+    {
+      "label": "Ngoại thất",
+      "href": "#ngoai-that"
+    },
+    {
+      "label": "Nội thất",
+      "href": "#noi-that"
+    }
   ],
   "hotline": "0933 805 902",
   "logo": {
-    "src": "/images/header/logo.webp",
+    "src": "/images/uploads/mxpjyoqs-imgi_2_logo.webp",
     "alt": "THACO TOWNER E"
   },
   "background": {
-    "src": "/images/header/hero-bg.webp",
+    "src": "/images/uploads/mxpjywy5-imgi_1_hero-bg.webp",
     "srcMobile": "",
     "alt": "Thaco Towner E chạy trên đường đô thị"
   },

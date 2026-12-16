@@ -1,10 +1,10 @@
 {
   "driveTest": {
     "label": "Đăng ký lái thử",
-    "heading": "Trải nghiệm\nthaco towner E",
+    "heading": "Trải nghiệm\nVAN E",
     "buttonLabel": "Đăng ký lái thử",
     "image": {
-      "src": "/images/uploads/mxpkcmlw-imgi_30_lai-thu.webp",
+      "src": "/images/cta/lai-thu.webp",
       "alt": "Đăng ký lái thử Thaco Towner E"
     }
   },

@@ -3,7 +3,7 @@
   "label": "Các phiên bản",
   "heading": "Đa dạng lựa chọn",
   "background": {
-    "src": "/images/uploads/mxpk6tu0-imgi_18_bg.webp",
+    "src": "/images/versions/bg.webp",
     "srcMobile": "",
     "alt": ""
   },
@@ -11,9 +11,9 @@
   "items": [
     {
       "id": "v26",
-      "name": "Towner e",
+      "name": "VAN E",
       "code": "v2.6-2s",
-      "displayName": "Towner E V2.6-2S",
+      "displayName": "VAN E V2.6-2S",
       "price": "489.000.000 VNĐ",
       "gift": "Tặng bộ sạc di động theo xe trị giá 20 triệu",
       "specs": [
@@ -34,16 +34,16 @@
           "label": "Động cơ điện"
         },
         {
-          "value": "300km",
+          "value": "250km",
           "label": "Quãng đường hoạt động"
         }
       ]
     },
     {
       "id": "v27",
-      "name": "Towner e",
+      "name": "VAN E",
       "code": "v2.7-2s",
-      "displayName": "Towner E V2.7-2S",
+      "displayName": "VAN E V2.7-2S",
       "price": "519.000.000 VNĐ",
       "gift": "Tặng bộ sạc di động theo xe trị giá 20 triệu",
       "specs": [
@@ -64,7 +64,7 @@
           "label": "Động cơ điện"
         },
         {
-          "value": "300km",
+          "value": "250km",
           "label": "Quãng đường hoạt động"
         }
       ]

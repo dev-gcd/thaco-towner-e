@@ -1,5 +1,5 @@
 {
-  "label": "VAN E",
+  "label": "Thaco Towner E",
   "ghostTitle": "ngoại thất",
   "view360": {
     "background": {
@@ -12,14 +12,14 @@
       "alt": "Ngoại thất Thaco Towner E"
     },
     "frames": [
-      "/images/360/20260925-v26/01.webp",
-      "/images/360/20260925-v26/02.webp",
-      "/images/360/20260925-v26/03.webp",
-      "/images/360/20260925-v26/04.webp",
-      "/images/360/20260925-v26/05.webp",
-      "/images/360/20260925-v26/06.webp",
-      "/images/360/20260925-v26/07.webp",
-      "/images/360/20260925-v26/08.webp"
+      "/images/360/20261216-111456-e2u9/01.webp",
+      "/images/360/20261216-111456-e2u9/02.webp",
+      "/images/360/20261216-111456-e2u9/03.webp",
+      "/images/360/20261216-111456-e2u9/04.webp",
+      "/images/360/20261216-111456-e2u9/05.webp",
+      "/images/360/20261216-111456-e2u9/06.webp",
+      "/images/360/20261216-111456-e2u9/07.webp",
+      "/images/360/20261216-111456-e2u9/08.webp"
     ],
     "byVersion": {
       "v27": {

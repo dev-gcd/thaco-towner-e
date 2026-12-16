@@ -23,13 +23,13 @@
   ],
   "hotline": "0933 805 902",
   "logo": {
-    "src": "/images/uploads/mxpk20d7-imgi_2_logo.webp",
-    "alt": "THACO TOWNER E"
+    "src": "/images/header/logo.webp",
+    "alt": "VAN E"
   },
   "background": {
-    "src": "/images/uploads/mxpjywy5-imgi_1_hero-bg.webp",
+    "src": "/images/header/hero-bg.webp",
     "srcMobile": "",
-    "alt": "Thaco Towner E chạy trên đường đô thị"
+    "alt": "VAN E chạy trên đường đô thị"
   },
   "title": "Xe tải van điện thế hệ mới",
   "description": "Giải pháp vận chuyển đô thị hiện đại với công nghệ pin 2c,\nsạc nhanh và khả năng vận hành ổn định."

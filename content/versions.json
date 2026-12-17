@@ -11,9 +11,9 @@
   "items": [
     {
       "id": "v26",
-      "name": "Towner e",
-      "code": "v2.6-2s",
-      "displayName": "Towner E V2.6-2S",
+      "name": "Van e",
+      "code": " V5.3-2S",
+      "displayName": "VAN E V5.3-2S",
       "price": "489.000.000 VNĐ",
       "gift": "Tặng bộ sạc di động theo xe trị giá 20 triệu",
       "specs": [
@@ -34,16 +34,16 @@
           "label": "Động cơ điện"
         },
         {
-          "value": "300km",
+          "value": "250km",
           "label": "Quãng đường hoạt động"
         }
       ]
     },
     {
       "id": "v27",
-      "name": "Towner e",
-      "code": "v2.7-2s",
-      "displayName": "Towner E V2.7-2S",
+      "name": "Van e",
+      "code": "V5.9-2S ",
+      "displayName": "Van E V5.9-2S ",
       "price": "519.000.000 VNĐ",
       "gift": "Tặng bộ sạc di động theo xe trị giá 20 triệu",
       "specs": [
@@ -64,7 +64,7 @@
           "label": "Động cơ điện"
         },
         {
-          "value": "300km",
+          "value": "250km",
           "label": "Quãng đường hoạt động"
         }
       ]
